@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Side B Society — a little corner for songs, stories, and everything in between.">
+  <title>Side B Society — Find your side</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="anindya_header" id="anindya_header">
+    <a class="anindya_logo" href="#anindya_home">side b<span>.</span></a>
+    <button class="anindya_menu_toggle" id="anindya_menu_toggle" aria-label="Toggle menu">☰</button>
+    <nav class="anindya_nav" id="anindya_nav">
+      <a href="#anindya_home" data-i18n="nav_home">Home</a>
+      <a href="#anindya_about" data-i18n="nav_about">Our story</a>
+      <a href="#anindya_playlists" data-i18n="nav_playlists">Playlists</a>
+      <a href="#anindya_mood_finder" data-i18n="nav_mood">Mood Matcher</a>
+      <a href="#anindya_discover" data-i18n="nav_discover">Discover</a>
+      <a href="#anindya_journal" data-i18n="nav_journal">Journal</a>
+      <a href="#anindya_submit" data-i18n="nav_submit">Submit a song</a>
+      <a href="#anindya_contact" data-i18n="nav_contact">Contact</a>
+      <div class="anindya_lang_switch" role="group" aria-label="Language switcher">
+        <button type="button" class="anindya_lang_btn active" data-lang="en">EN</button>
+        <span>/</span>
+        <button type="button" class="anindya_lang_btn" data-lang="id">ID</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="anindya_hero anindya_section" id="anindya_home">
+      <div class="anindya_hero_copy">
+        <p class="anindya_eyebrow" data-i18n="hero_eyebrow">A LITTLE CORNER FOR MUSIC PEOPLE</p>
+        <h1 data-i18n-html="hero_title">Some songs just<br><em>feel like you.</em></h1>
+        <p class="anindya_intro" data-i18n="hero_intro">A place where we find our next repeat, keep the songs that mean something, and share a little piece of our world.</p>
+        <div class="anindya_button_row">
+          <a class="anindya_button" href="#anindya_playlists" data-i18n="hero_btn">Explore the playlists</a>
+          <a class="anindya_text_link" href="#anindya_about"><span data-i18n="hero_link">Get to know us</span> <span>↗</span></a>
+        </div>
+      </div>
+      <div class="anindya_hero_art" aria-label="Vinyl illustration">
+        <div class="anindya_sun"></div>
+        <div class="anindya_record"><div class="anindya_record_center">SIDE<br>B</div></div>
+        <span class="anindya_scribble anindya_scribble_one" data-i18n-html="scribble_one">press play<br>and stay awhile</span>
+        <span class="anindya_scribble anindya_scribble_two" data-i18n="scribble_two">est. for the love of sound</span>
+      </div>
+      <span class="anindya_side_note" data-i18n="side_note">SCROLL TO EXPLORE — 001</span>
+    </section>
+
+    <section class="anindya_section anindya_about" id="anindya_about">
+      <div class="anindya_section_heading">
+        <p class="anindya_eyebrow" data-i18n="about_eyebrow">01 / OUR STORY</p>
+        <h2 data-i18n-html="about_title">Not just music.<br><em>It's a feeling.</em></h2>
+      </div>
+      <div class="anindya_about_text">
+        <p data-i18n="about_p1">Side B Society is an independent music corner made for curious listeners. We collect songs for slow mornings, long rides, late-night thoughts, and all the little moments in between.</p>
+        <p data-i18n="about_p2">No perfect taste required. Just bring your ears, your stories, and a song you can't stop playing.</p>
+        <a class="anindya_text_link" href="#anindya_submit"><span data-i18n="about_link">Share a song with us</span> <span>↗</span></a>
+      </div>
+      <div class="anindya_about_stamp" data-i18n-html="about_stamp">GOOD<br>SONGS<br>GOOD<br>COMPANY</div>
+    </section>
+
+    <section class="anindya_section anindya_playlists" id="anindya_playlists">
+      <div class="anindya_section_top">
+        <div><p class="anindya_eyebrow" data-i18n="pl_eyebrow">02 / THE LISTENING ROOM</p><h2 data-i18n-html="pl_title">A playlist for<br><em>every little mood.</em></h2></div>
+        <p class="anindya_section_blurb" data-i18n="pl_blurb">Pick a feeling. We'll bring the soundtrack.</p>
+      </div>
+      <div class="anindya_playlist_grid">
+        <article class="anindya_playlist_card anindya_card_sage"><div class="anindya_card_art anindya_art_morning"><span>01</span><i></i></div><p class="anindya_card_type" data-i18n="pl1_type">SOFT & SUNNY</p><h3>Slow Morning Club</h3><p data-i18n="pl1_desc">For coffee, open windows, and nowhere to rush.</p><button class="anindya_play_button" data-track="0"><span data-i18n="pl_play">Play playlist</span> <span>▶</span></button></article>
+        <article class="anindya_playlist_card anindya_card_clay"><div class="anindya_card_art anindya_art_drive"><span>02</span><i></i></div><p class="anindya_card_type" data-i18n="pl2_type">ON THE WAY</p><h3>Windows Down</h3><p data-i18n="pl2_desc">For long roads and singing the wrong lyrics.</p><button class="anindya_play_button" data-track="1"><span data-i18n="pl_play">Play playlist</span> <span>▶</span></button></article>
+        <article class="anindya_playlist_card anindya_card_blue"><div class="anindya_card_art anindya_art_night"><span>03</span><i></i></div><p class="anindya_card_type" data-i18n="pl3_type">AFTER HOURS</p><h3>3AM, Maybe</h3><p data-i18n="pl3_desc">For thoughts that only show up after midnight.</p><button class="anindya_play_button" data-track="2"><span data-i18n="pl_play">Play playlist</span> <span>▶</span></button></article>
+      </div>
+    </section>
+
+    <section class="anindya_section" id="anindya_mood_finder">
+      <div class="anindya_mood_matcher">
+        <div class="anindya_mood_intro">
+          <p class="anindya_eyebrow" data-i18n="mood_eyebrow">03 / MOOD MATCHER</p>
+          <h2 data-i18n-html="mood_title">How are you<br><em>feeling today?</em></h2>
+          <p data-i18n="mood_desc">Pick a mood and we'll find 10 songs for it. Not quite your vibe? Shuffle another 10.</p>
+        </div>
+        <div class="anindya_mood_choices" role="group" aria-label="Choose your mood">
+          <button class="anindya_mood_choice" type="button" data-mood="happy"><strong data-i18n="m_happy">☀ Happy</strong><small data-i18n="m_happy_sub">Bright, feel-good songs</small></button>
+          <button class="anindya_mood_choice" type="button" data-mood="sad"><strong data-i18n="m_sad">☁ Sad</strong><small data-i18n="m_sad_sub">For the softer days</small></button>
+          <button class="anindya_mood_choice" type="button" data-mood="calm"><strong data-i18n="m_calm">〰 Calm</strong><small data-i18n="m_calm_sub">Slow down and breathe</small></button>
+          <button class="anindya_mood_choice" type="button" data-mood="energetic"><strong data-i18n="m_energetic">✳ Energetic</strong><small data-i18n="m_energetic_sub">Get up and move</small></button>
+          <button class="anindya_mood_choice" type="button" data-mood="romantic"><strong data-i18n="m_romantic">♡ Romantic</strong><small data-i18n="m_romantic_sub">All the butterflies</small></button>
+          <button class="anindya_mood_choice" type="button" data-mood="confident"><strong data-i18n="m_confident">↗ Confident</strong><small data-i18n="m_confident_sub">Main-character energy</small></button>
+        </div>
+        <div class="anindya_mood_results" id="anindya_mood_results" aria-live="polite" hidden>
+          <div class="anindya_mood_results_head"><div><p class="anindya_eyebrow" id="anindya_mood_day">TODAY'S SELECTION</p><h3 id="anindya_mood_title">Your mood, your soundtrack.</h3></div><button class="anindya_mood_shuffle" id="anindya_mood_shuffle" type="button" data-i18n="mood_shuffle">Shuffle 10 more ↻</button></div>
+          <div class="anindya_mood_tracks" id="anindya_mood_tracks"></div>
+          <p class="anindya_mood_note" data-i18n="mood_note">Song links open Spotify search results. Daily picks refresh automatically; shuffle gives us another set without repeating songs until the mood's collection runs out.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="anindya_section anindya_discover" id="anindya_discover">
+      <div class="anindya_discover_intro"><p class="anindya_eyebrow" data-i18n="disc_eyebrow">04 / FRESH FINDS</p><h2 data-i18n-html="disc_title">Meet your<br><em>next favorite.</em></h2><p data-i18n="disc_desc">Little discoveries, handpicked for our listening hours.</p></div>
+      <div class="anindya_track_list">
+        <button class="anindya_track" data-track="0"><span class="anindya_track_no">01</span><span class="anindya_track_title"><strong>Golden Hour Demo</strong><small>Side B Selection · Soft pop</small></span><span class="anindya_track_length">03:45</span><span class="anindya_track_play">▶</span></button>
+        <button class="anindya_track" data-track="1"><span class="anindya_track_no">02</span><span class="anindya_track_title"><strong>Somewhere, Slowly</strong><small>Side B Selection · Indie</small></span><span class="anindya_track_length">04:12</span><span class="anindya_track_play">▶</span></button>
+        <button class="anindya_track" data-track="2"><span class="anindya_track_no">03</span><span class="anindya_track_title"><strong>Blue Room</strong><small>Side B Selection · Dream pop</small></span><span class="anindya_track_length">03:28</span><span class="anindya_track_play">▶</span></button>
+      </div>
+      <p class="anindya_demo_note" data-i18n="disc_note">A little set of original instrumental demos, made for our Side B listening room.</p>
+    </section>
+
+    <section class="anindya_section anindya_journal" id="anindya_journal">
+      <div class="anindya_section_top"><div><p class="anindya_eyebrow" data-i18n="jour_eyebrow">05 / THE JOURNAL</p><h2 data-i18n-html="jour_title">Little notes<br><em>between songs.</em></h2></div><p class="anindya_section_blurb" data-i18n="jour_blurb">Because sometimes a song says what we can't.</p></div>
+      <div class="anindya_journal_grid">
+        <article class="anindya_journal_feature"><div class="anindya_journal_art"><span data-i18n-html="jour_art">LISTEN<br>CLOSELY</span><i></i></div><p class="anindya_card_type" data-i18n="jour_type">LISTENING NOTES · 5 MIN READ</p><h3 data-i18n="jour_feat_title">On keeping a song for a version of yourself.</h3><p data-i18n="jour_feat_desc">Some tracks become tiny time capsules. One intro, and suddenly we're somewhere we haven't been in years.</p></article>
+        <article class="anindya_quote"><span class="anindya_quote_mark">“</span><blockquote data-i18n="jour_quote">Maybe the best playlist is just a collection of places we've been.</blockquote><p data-i18n="jour_quote_by">— A note from our listening room</p></article>
+      </div>
+    </section>
+
+    <section class="anindya_section anindya_submit" id="anindya_submit">
+      <div><p class="anindya_eyebrow" data-i18n="sub_eyebrow">06 / YOUR TURN</p><h2 data-i18n-html="sub_title">Got a song<br><em>for our room?</em></h2><p data-i18n="sub_desc">Send us that one track you think more people should hear. It could end up in our next little collection.</p></div>
+      <form class="anindya_form anindya_submit_form" id="anindya_song_form">
+        <label><span data-i18n="sub_lbl_name">Your name</span><input type="text" name="name" data-i18n-ph="sub_ph_name" placeholder="What should we call you?" required></label>
+        <label><span data-i18n="sub_lbl_song">Song title</span><input type="text" name="song" data-i18n-ph="sub_ph_song" placeholder="Name of the song" required></label>
+        <label><span data-i18n="sub_lbl_artist">Artist</span><input type="text" name="artist" data-i18n-ph="sub_ph_artist" placeholder="Who's the artist?" required></label>
+        <label><span data-i18n="sub_lbl_reason">Why this song?</span><textarea name="reason" rows="3" data-i18n-ph="sub_ph_reason" placeholder="Tell us a little story..."></textarea></label>
+        <button class="anindya_button" type="submit"><span data-i18n="sub_btn">Send your pick</span> <span>↗</span></button>
+        <p class="anindya_form_message" id="anindya_song_message" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="anindya_section anindya_contact" id="anindya_contact">
+      <div class="anindya_contact_copy"><p class="anindya_eyebrow" data-i18n="con_eyebrow">07 / SAY HELLO</p><h2 data-i18n-html="con_title">Let's talk<br><em>music.</em></h2><p data-i18n="con_desc">Have a collaboration idea, a playlist request, or just want to say hi? Our chat is open.</p></div>
+      <div class="anindya_form anindya_whatsapp_form">
+        <p class="anindya_whatsapp_intro" data-i18n="con_wa_intro">Pick a topic first. We have prepared the message—just continue via WhatsApp.</p>
+        <label for="anindya_whatsapp_topic" data-i18n="con_wa_label">I WANT TO TALK ABOUT...</label>
+        <select id="anindya_whatsapp_topic">
+          <option value="playlist" data-i18n="opt_playlist">Playlist request</option>
+          <option value="collab" data-i18n="opt_collab">Collaboration</option>
+          <option value="recommend" data-i18n="opt_recommend">Song recommendation</option>
+          <option value="feature" data-i18n="opt_feature">Music feature</option>
+          <option value="feedback" data-i18n="opt_feedback">Feedback</option>
+          <option value="other" data-i18n="opt_other">Something else</option>
+        </select>
+        <a class="anindya_button" id="anindya_whatsapp_link" href="https://wa.me/62895422393070" target="_blank" rel="noopener"><span data-i18n="con_wa_btn">Continue to WhatsApp</span> <span>↗</span></a>
+        <p class="anindya_form_message" data-i18n="con_wa_note">Your message will open in WhatsApp automatically. Just press Send.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="anindya_footer"><a class="anindya_logo" href="#anindya_home">side b<span>.</span></a><p data-i18n="footer_tag">Made for the love of listening.</p><span>© 2026 SIDE B SOCIETY</span></footer>
+
+  <div class="anindya_player" id="anindya_player">
+    <div class="anindya_player_track"><div class="anindya_player_cover">B</div><div><strong id="anindya_now_title" data-i18n="player_idle">Nothing playing yet</strong><small id="anindya_now_artist" data-i18n="player_sub">Choose a track to begin</small></div></div>
+    <div class="anindya_player_controls"><div class="anindya_player_buttons"><button id="anindya_prev" aria-label="Previous track">|◀</button><button class="anindya_main_play" id="anindya_play" aria-label="Play">▶</button><button id="anindya_next" aria-label="Next track">▶|</button></div><div class="anindya_progress"><span id="anindya_current_time">0:00</span><input id="anindya_seek" type="range" min="0" max="100" value="0" aria-label="Track progress"><span id="anindya_duration">0:00</span></div></div>
+    <div class="anindya_player_volume"><span>VOL</span><input id="anindya_volume" type="range" min="0" max="1" step="0.05" value="0.7" aria-label="Volume"></div>
+    <audio id="anindya_audio" preload="metadata"></audio>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
